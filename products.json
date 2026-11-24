@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-11-22T03:49:16.732Z",
+  "scrapedAt": "2026-11-24T03:12:57.602Z",
   "store": {
     "name": "Saf Hobi Atölye",
     "trendyol": "https://www.trendyol.com/magaza/saf-hobi-atolye-design-hand-made-m-1161687",
@@ -55,6 +55,7 @@
     "Oyuncu Kulaklık",
     "Paten",
     "Peluş Oyuncak",
+    "Pilli Diş Fırçası",
     "Playstation Aksesuarı",
     "Runner & Amerikan Servisi",
     "Saksı",
@@ -254,6 +255,30 @@
       ]
     },
     {
+      "id": 1201450454,
+      "name": "AirTag Uyumlu Döndürmeli Kilitli 3D Baskı Koruyucu Anahtarlık",
+      "brand": "SAF HOBİ ATÖLYE DESİGN",
+      "category": "Anahtarlık",
+      "url": "https://www.trendyol.com/saf-hobi-atolye-design/airtag-uyumlu-dondurmeli-kilitli-3d-baski-koruyucu-anahtarlik-p-1201450454",
+      "price": 200,
+      "originalPrice": null,
+      "priceText": "200",
+      "currency": "TL",
+      "rating": null,
+      "reviewCount": 0,
+      "freeCargo": false,
+      "badges": [
+        "Kupon Fırsatı",
+        "2 Adede %10"
+      ],
+      "images": [
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1961/prod/QC_PREP/20260919/14/e91441a3-cbeb-30e1-b3b3-e80c1fff4b7a/1_org_zoom.jpg"
+      ],
+      "localImages": [
+        "assets/products/1201450454-0.webp"
+      ]
+    },
+    {
       "id": 1155414216,
       "name": "Nefes Egzersiz Anahtarlığı – Taşınabilir Sakinleşme ve Odaklanma Aparatı",
       "brand": "SAF HOBİ ATÖLYE DESİGN",
@@ -292,7 +317,7 @@
       "freeCargo": true,
       "badges": [
         "Kargo Bedava",
-        "75 TL Kupon"
+        "Kupon Fırsatı"
       ],
       "images": [
         "https://cdn.dsmcdn.com/mnresize/800/-/ty1945/prod/QC_PREP/20260821/17/da5223ff-dfbf-3978-a6ad-25fa8a78c6d3/1_org_zoom.jpg"
@@ -316,7 +341,7 @@
       "freeCargo": true,
       "badges": [
         "Kargo Bedava",
-        "75 TL Kupon",
+        "Kupon Fırsatı",
         "2 Adede %10"
       ],
       "images": [
@@ -394,8 +419,8 @@
       "reviewCount": 0,
       "freeCargo": true,
       "badges": [
-        "Kargo Bedava",
         "275 TL Kupon",
+        "Kargo Bedava",
         "2 Adede %10"
       ],
       "images": [
@@ -733,35 +758,6 @@
       ]
     },
     {
-      "id": 1052360215,
-      "name": "“El Yapımı Epoksi Tasarım | Sevgiyle Hazırlanmış Hobi Ürünü | Benzersiz ve Özgün”",
-      "brand": "SAF HOBİ",
-      "category": "Dekoratif Obje ve Biblo",
-      "url": "https://www.trendyol.com/saf-hobi/el-yapimi-epoksi-tasarim-sevgiyle-hazirlanmis-hobi-urunu-benzersiz-ve-ozgun-p-1052360215",
-      "price": 350,
-      "originalPrice": null,
-      "priceText": "350",
-      "currency": "TL",
-      "rating": null,
-      "reviewCount": 0,
-      "freeCargo": true,
-      "badges": [
-        "Kargo Bedava",
-        "Kupon Fırsatı",
-        "2 Adede %10"
-      ],
-      "images": [
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1790/prod/QC_PREP/20251118/17/5d30e353-2a29-3c3e-8517-fdc1c77edfb6/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1789/prod/QC_PREP/20251118/17/d3b66947-8584-3199-8f69-62047de5e2bd/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1788/prod/QC_PREP/20251118/17/b1823c8d-a724-327d-a4ac-88bafc7047fc/1_org_zoom.jpg"
-      ],
-      "localImages": [
-        "assets/products/1052360215-0.webp",
-        "assets/products/1052360215-1.webp",
-        "assets/products/1052360215-2.webp"
-      ]
-    },
-    {
       "id": 1052217205,
       "name": "“El Yapımı Epoksi Tasarım | Sevgiyle Hazırlanmış Hobi Ürünü | Benzersiz ve Özgün”",
       "brand": "SAF HOBİ",
@@ -849,6 +845,35 @@
       ]
     },
     {
+      "id": 1052360215,
+      "name": "“El Yapımı Epoksi Tasarım | Sevgiyle Hazırlanmış Hobi Ürünü | Benzersiz ve Özgün”",
+      "brand": "SAF HOBİ",
+      "category": "Dekoratif Obje ve Biblo",
+      "url": "https://www.trendyol.com/saf-hobi/el-yapimi-epoksi-tasarim-sevgiyle-hazirlanmis-hobi-urunu-benzersiz-ve-ozgun-p-1052360215",
+      "price": 350,
+      "originalPrice": null,
+      "priceText": "350",
+      "currency": "TL",
+      "rating": null,
+      "reviewCount": 0,
+      "freeCargo": true,
+      "badges": [
+        "Kargo Bedava",
+        "Kupon Fırsatı",
+        "2 Adede %10"
+      ],
+      "images": [
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1790/prod/QC_PREP/20251118/17/5d30e353-2a29-3c3e-8517-fdc1c77edfb6/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1789/prod/QC_PREP/20251118/17/d3b66947-8584-3199-8f69-62047de5e2bd/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1788/prod/QC_PREP/20251118/17/b1823c8d-a724-327d-a4ac-88bafc7047fc/1_org_zoom.jpg"
+      ],
+      "localImages": [
+        "assets/products/1052360215-0.webp",
+        "assets/products/1052360215-1.webp",
+        "assets/products/1052360215-2.webp"
+      ]
+    },
+    {
       "id": 1052361497,
       "name": "“El Yapımı Epoksi Tasarım | Sevgiyle Hazırlanmış Hobi Ürünü | Benzersiz ve Özgün”",
       "brand": "SAF HOBİ",
@@ -905,35 +930,6 @@
       ]
     },
     {
-      "id": 1054105574,
-      "name": "“El Yapımı Epoksi Tasarım | Sevgiyle Hazırlanmış Hobi Ürünü | Benzersiz ve Özgün”",
-      "brand": "SAF HOBİ",
-      "category": "Dekoratif Obje ve Biblo",
-      "url": "https://www.trendyol.com/saf-hobi/el-yapimi-epoksi-tasarim-sevgiyle-hazirlanmis-hobi-urunu-benzersiz-ve-ozgun-p-1054105574",
-      "price": 400,
-      "originalPrice": null,
-      "priceText": "400",
-      "currency": "TL",
-      "rating": null,
-      "reviewCount": 0,
-      "freeCargo": true,
-      "badges": [
-        "Kargo Bedava",
-        "Kupon Fırsatı",
-        "2 Adede %10"
-      ],
-      "images": [
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1793/prod/QC_PREP/20251121/19/bd90e231-48ee-3578-a362-3f8de5f60293/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1791/prod/QC_PREP/20251121/19/1f63105e-503b-3ac7-8ea7-6d7269c93968/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1791/prod/QC_PREP/20251121/19/a378c1c3-f1b0-3c56-a322-55cdd2ac6ac3/1_org_zoom.jpg"
-      ],
-      "localImages": [
-        "assets/products/1054105574-0.webp",
-        "assets/products/1054105574-1.webp",
-        "assets/products/1054105574-2.webp"
-      ]
-    },
-    {
       "id": 1052342383,
       "name": "“El Yapımı Epoksi Tasarım | Sevgiyle Hazırlanmış Hobi Ürünü | Benzersiz ve Özgün”",
       "brand": "SAF HOBİ",
@@ -960,6 +956,35 @@
         "assets/products/1052342383-0.webp",
         "assets/products/1052342383-1.webp",
         "assets/products/1052342383-2.webp"
+      ]
+    },
+    {
+      "id": 1054105574,
+      "name": "“El Yapımı Epoksi Tasarım | Sevgiyle Hazırlanmış Hobi Ürünü | Benzersiz ve Özgün”",
+      "brand": "SAF HOBİ",
+      "category": "Dekoratif Obje ve Biblo",
+      "url": "https://www.trendyol.com/saf-hobi/el-yapimi-epoksi-tasarim-sevgiyle-hazirlanmis-hobi-urunu-benzersiz-ve-ozgun-p-1054105574",
+      "price": 400,
+      "originalPrice": null,
+      "priceText": "400",
+      "currency": "TL",
+      "rating": null,
+      "reviewCount": 0,
+      "freeCargo": true,
+      "badges": [
+        "Kargo Bedava",
+        "Kupon Fırsatı",
+        "2 Adede %10"
+      ],
+      "images": [
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1793/prod/QC_PREP/20251121/19/bd90e231-48ee-3578-a362-3f8de5f60293/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1791/prod/QC_PREP/20251121/19/1f63105e-503b-3ac7-8ea7-6d7269c93968/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1791/prod/QC_PREP/20251121/19/a378c1c3-f1b0-3c56-a322-55cdd2ac6ac3/1_org_zoom.jpg"
+      ],
+      "localImages": [
+        "assets/products/1054105574-0.webp",
+        "assets/products/1054105574-1.webp",
+        "assets/products/1054105574-2.webp"
       ]
     },
     {
@@ -1247,34 +1272,6 @@
       ]
     },
     {
-      "id": 981637124,
-      "name": "El Emeği Epoksi Reçine Saksı / Dekoratif Obje (Çiçeksiz) - Kadın Tasarımı",
-      "brand": "SAF HOBİ",
-      "category": "Dekoratif Obje ve Biblo",
-      "url": "https://www.trendyol.com/saf-hobi/el-emegi-epoksi-recine-saksi-dekoratif-obje-ciceksiz-kadin-tasarimi-p-981637124",
-      "price": 270,
-      "originalPrice": null,
-      "priceText": "270",
-      "currency": "TL",
-      "rating": null,
-      "reviewCount": 0,
-      "freeCargo": false,
-      "badges": [
-        "Kupon Fırsatı",
-        "2 Adede %10"
-      ],
-      "images": [
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1796/prod/QC_ENRICHMENT/20251203/15/c8a8a9d4-0efe-3625-a09f-a0d08adba93c/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1794/prod/QC_ENRICHMENT/20251203/15/6829e83e-f0fa-3f8e-9456-bda1634384a0/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1795/prod/QC_ENRICHMENT/20251203/15/76bc6559-af82-39b6-b894-df4c1ffa5e18/1_org_zoom.jpg"
-      ],
-      "localImages": [
-        "assets/products/981637124-0.webp",
-        "assets/products/981637124-1.webp",
-        "assets/products/981637124-2.webp"
-      ]
-    },
-    {
       "id": 982492866,
       "name": "El Emeği Epoksi Reçine Saksı / Dekoratif Obje (Çiçeksiz) - Kadın Tasarımı",
       "brand": "SAF HOBİ",
@@ -1300,6 +1297,34 @@
         "assets/products/982492866-0.webp",
         "assets/products/982492866-1.webp",
         "assets/products/982492866-2.webp"
+      ]
+    },
+    {
+      "id": 981637124,
+      "name": "El Emeği Epoksi Reçine Saksı / Dekoratif Obje (Çiçeksiz) - Kadın Tasarımı",
+      "brand": "SAF HOBİ",
+      "category": "Dekoratif Obje ve Biblo",
+      "url": "https://www.trendyol.com/saf-hobi/el-emegi-epoksi-recine-saksi-dekoratif-obje-ciceksiz-kadin-tasarimi-p-981637124",
+      "price": 270,
+      "originalPrice": null,
+      "priceText": "270",
+      "currency": "TL",
+      "rating": null,
+      "reviewCount": 0,
+      "freeCargo": false,
+      "badges": [
+        "Kupon Fırsatı",
+        "2 Adede %10"
+      ],
+      "images": [
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1796/prod/QC_ENRICHMENT/20251203/15/c8a8a9d4-0efe-3625-a09f-a0d08adba93c/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1794/prod/QC_ENRICHMENT/20251203/15/6829e83e-f0fa-3f8e-9456-bda1634384a0/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1795/prod/QC_ENRICHMENT/20251203/15/76bc6559-af82-39b6-b894-df4c1ffa5e18/1_org_zoom.jpg"
+      ],
+      "localImages": [
+        "assets/products/981637124-0.webp",
+        "assets/products/981637124-1.webp",
+        "assets/products/981637124-2.webp"
       ]
     },
     {
@@ -1387,35 +1412,6 @@
       ]
     },
     {
-      "id": 982483595,
-      "name": "El Emeği Epoksi Reçine Saksı / Dekoratif Obje (Çiçeksiz) - Kadın Tasarımı",
-      "brand": "SAF HOBİ",
-      "category": "Dekoratif Obje ve Biblo",
-      "url": "https://www.trendyol.com/saf-hobi/el-emegi-epoksi-recine-saksi-dekoratif-obje-ciceksiz-kadin-tasarimi-p-982483595",
-      "price": 350,
-      "originalPrice": null,
-      "priceText": "350",
-      "currency": "TL",
-      "rating": null,
-      "reviewCount": 0,
-      "freeCargo": true,
-      "badges": [
-        "Kargo Bedava",
-        "Kupon Fırsatı",
-        "2 Adede %10"
-      ],
-      "images": [
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1750/prod/QC_ENRICHMENT/20250907/11/24f306e9-1af3-361b-9614-3c455d8d7674/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1750/prod/QC_ENRICHMENT/20250907/11/bbc40958-9563-3583-8cc3-fda33841142b/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1749/prod/QC_ENRICHMENT/20250907/11/ca24a91d-8cf1-3733-aacd-b0c333041bdf/1_org_zoom.jpg"
-      ],
-      "localImages": [
-        "assets/products/982483595-0.webp",
-        "assets/products/982483595-1.webp",
-        "assets/products/982483595-2.webp"
-      ]
-    },
-    {
       "id": 979514890,
       "name": "El Emeği Epoksi Reçine Saksı / Dekoratif Obje (Çiçeksiz) - Kadın Tasarımı",
       "brand": "SAF HOBİ",
@@ -1473,6 +1469,35 @@
       ]
     },
     {
+      "id": 982483595,
+      "name": "El Emeği Epoksi Reçine Saksı / Dekoratif Obje (Çiçeksiz) - Kadın Tasarımı",
+      "brand": "SAF HOBİ",
+      "category": "Dekoratif Obje ve Biblo",
+      "url": "https://www.trendyol.com/saf-hobi/el-emegi-epoksi-recine-saksi-dekoratif-obje-ciceksiz-kadin-tasarimi-p-982483595",
+      "price": 350,
+      "originalPrice": null,
+      "priceText": "350",
+      "currency": "TL",
+      "rating": null,
+      "reviewCount": 0,
+      "freeCargo": true,
+      "badges": [
+        "Kargo Bedava",
+        "Kupon Fırsatı",
+        "2 Adede %10"
+      ],
+      "images": [
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1750/prod/QC_ENRICHMENT/20250907/11/24f306e9-1af3-361b-9614-3c455d8d7674/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1750/prod/QC_ENRICHMENT/20250907/11/bbc40958-9563-3583-8cc3-fda33841142b/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1749/prod/QC_ENRICHMENT/20250907/11/ca24a91d-8cf1-3733-aacd-b0c333041bdf/1_org_zoom.jpg"
+      ],
+      "localImages": [
+        "assets/products/982483595-0.webp",
+        "assets/products/982483595-1.webp",
+        "assets/products/982483595-2.webp"
+      ]
+    },
+    {
       "id": 978976628,
       "name": "El Emeği Epoksi Reçine Saksı / Dekoratif Obje (Çiçeksiz) - Kadın Tasarımı",
       "brand": "SAF HOBİ",
@@ -1499,93 +1524,6 @@
         "assets/products/978976628-0.webp",
         "assets/products/978976628-1.webp",
         "assets/products/978976628-2.webp"
-      ]
-    },
-    {
-      "id": 982484662,
-      "name": "El Emeği Epoksi Reçine Saksı / Dekoratif Obje (Çiçeksiz) - Kadın Tasarımı",
-      "brand": "SAF HOBİ",
-      "category": "Dekoratif Obje ve Biblo",
-      "url": "https://www.trendyol.com/saf-hobi/el-emegi-epoksi-recine-saksi-dekoratif-obje-ciceksiz-kadin-tasarimi-p-982484662",
-      "price": 400,
-      "originalPrice": null,
-      "priceText": "400",
-      "currency": "TL",
-      "rating": null,
-      "reviewCount": 0,
-      "freeCargo": true,
-      "badges": [
-        "Kargo Bedava",
-        "Kupon Fırsatı",
-        "2 Adede %10"
-      ],
-      "images": [
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1748/prod/QC_ENRICHMENT/20250907/11/945ac9a3-c7cc-3615-8aa8-2ebabfa03d8d/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1749/prod/QC_ENRICHMENT/20250907/11/503f1191-3a6b-30af-bf2d-c1c65f9060f8/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1749/prod/QC_ENRICHMENT/20250907/11/cba3ec87-c154-3b0b-8360-0e51bc229eff/1_org_zoom.jpg"
-      ],
-      "localImages": [
-        "assets/products/982484662-0.webp",
-        "assets/products/982484662-1.webp",
-        "assets/products/982484662-2.webp"
-      ]
-    },
-    {
-      "id": 979512424,
-      "name": "El Emeği Epoksi Reçine Saksı / Dekoratif Obje (Çiçeksiz) - Kadın Tasarımı",
-      "brand": "SAF HOBİ",
-      "category": "Dekoratif Obje ve Biblo",
-      "url": "https://www.trendyol.com/saf-hobi/el-emegi-epoksi-recine-saksi-dekoratif-obje-ciceksiz-kadin-tasarimi-p-979512424",
-      "price": 450,
-      "originalPrice": null,
-      "priceText": "450",
-      "currency": "TL",
-      "rating": null,
-      "reviewCount": 0,
-      "freeCargo": true,
-      "badges": [
-        "Kargo Bedava",
-        "Kupon Fırsatı",
-        "2 Adede %10"
-      ],
-      "images": [
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1748/prod/QC_ENRICHMENT/20250907/12/b7a30943-b472-31df-bfcb-8a9e7fdc9fd6/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1748/prod/QC_ENRICHMENT/20250907/12/beda7efe-d55c-3085-a648-3bc19254b840/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1749/prod/QC_ENRICHMENT/20250907/12/d28deab0-915d-37f2-8551-d2f8f9602d20/1_org_zoom.jpg"
-      ],
-      "localImages": [
-        "assets/products/979512424-0.webp",
-        "assets/products/979512424-1.webp",
-        "assets/products/979512424-2.webp"
-      ]
-    },
-    {
-      "id": 982487538,
-      "name": "El Emeği Epoksi Reçine Saksı / Dekoratif Obje (Çiçeksiz) - Kadın Tasarımı",
-      "brand": "SAF HOBİ",
-      "category": "Dekoratif Obje ve Biblo",
-      "url": "https://www.trendyol.com/saf-hobi/el-emegi-epoksi-recine-saksi-dekoratif-obje-ciceksiz-kadin-tasarimi-p-982487538",
-      "price": 400,
-      "originalPrice": null,
-      "priceText": "400",
-      "currency": "TL",
-      "rating": null,
-      "reviewCount": 0,
-      "freeCargo": true,
-      "badges": [
-        "Kargo Bedava",
-        "Kupon Fırsatı",
-        "2 Adede %10"
-      ],
-      "images": [
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1749/prod/QC_ENRICHMENT/20250907/11/0e0dac54-a720-329d-9d6e-cb4272155941/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1748/prod/QC_ENRICHMENT/20250907/11/11f7c7cf-d996-31c3-a373-d4422de4d00b/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1748/prod/QC_ENRICHMENT/20250907/11/a3a45f4c-92a8-3c9a-9dcf-78881d41adb9/1_org_zoom.jpg"
-      ],
-      "localImages": [
-        "assets/products/982487538-0.webp",
-        "assets/products/982487538-1.webp",
-        "assets/products/982487538-2.webp"
       ]
     },
     {
@@ -1618,35 +1556,6 @@
       ]
     },
     {
-      "id": 979540686,
-      "name": "El Emeği Epoksi Reçine Saksı / Dekoratif Obje (Çiçeksiz) - Kadın Tasarımı",
-      "brand": "SAF HOBİ",
-      "category": "Dekoratif Obje ve Biblo",
-      "url": "https://www.trendyol.com/saf-hobi/el-emegi-epoksi-recine-saksi-dekoratif-obje-ciceksiz-kadin-tasarimi-p-979540686",
-      "price": 400,
-      "originalPrice": null,
-      "priceText": "400",
-      "currency": "TL",
-      "rating": null,
-      "reviewCount": 0,
-      "freeCargo": true,
-      "badges": [
-        "Kargo Bedava",
-        "Kupon Fırsatı",
-        "2 Adede %10"
-      ],
-      "images": [
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1750/prod/QC_ENRICHMENT/20250907/12/f84ecb33-4143-3824-aa05-8d201b0c7132/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1748/prod/QC_ENRICHMENT/20250907/12/df201752-6823-3e7d-a97c-3da82293614e/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1750/prod/QC_ENRICHMENT/20250907/12/98a6496f-c8be-3d36-a4e4-47032cd50f74/1_org_zoom.jpg"
-      ],
-      "localImages": [
-        "assets/products/979540686-0.webp",
-        "assets/products/979540686-1.webp",
-        "assets/products/979540686-2.webp"
-      ]
-    },
-    {
       "id": 979538899,
       "name": "El Emeği Epoksi Reçine Saksı / Dekoratif Obje (Çiçeksiz) - Kadın Tasarımı",
       "brand": "SAF HOBİ",
@@ -1673,6 +1582,122 @@
         "assets/products/979538899-0.webp",
         "assets/products/979538899-1.webp",
         "assets/products/979538899-2.webp"
+      ]
+    },
+    {
+      "id": 979530660,
+      "name": "El Emeği Epoksi Reçine Saksı / Dekoratif Obje (Çiçeksiz) - Kadın Tasarımı",
+      "brand": "SAF HOBİ",
+      "category": "Dekoratif Obje ve Biblo",
+      "url": "https://www.trendyol.com/saf-hobi/el-emegi-epoksi-recine-saksi-dekoratif-obje-ciceksiz-kadin-tasarimi-p-979530660",
+      "price": 450,
+      "originalPrice": null,
+      "priceText": "450",
+      "currency": "TL",
+      "rating": null,
+      "reviewCount": 0,
+      "freeCargo": true,
+      "badges": [
+        "Kargo Bedava",
+        "Kupon Fırsatı",
+        "2 Adede %10"
+      ],
+      "images": [
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1750/prod/QC_ENRICHMENT/20250907/12/73c99be8-ddfe-3bc1-a98e-2d5798c639c2/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1748/prod/QC_ENRICHMENT/20250907/12/95274150-27a5-3bb1-8f51-8f695067bced/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1749/prod/QC_ENRICHMENT/20250907/12/f55fa12a-299b-31d1-9000-0a9677e6557a/1_org_zoom.jpg"
+      ],
+      "localImages": [
+        "assets/products/979530660-0.webp",
+        "assets/products/979530660-1.webp",
+        "assets/products/979530660-2.webp"
+      ]
+    },
+    {
+      "id": 982487538,
+      "name": "El Emeği Epoksi Reçine Saksı / Dekoratif Obje (Çiçeksiz) - Kadın Tasarımı",
+      "brand": "SAF HOBİ",
+      "category": "Dekoratif Obje ve Biblo",
+      "url": "https://www.trendyol.com/saf-hobi/el-emegi-epoksi-recine-saksi-dekoratif-obje-ciceksiz-kadin-tasarimi-p-982487538",
+      "price": 400,
+      "originalPrice": null,
+      "priceText": "400",
+      "currency": "TL",
+      "rating": null,
+      "reviewCount": 0,
+      "freeCargo": true,
+      "badges": [
+        "Kargo Bedava",
+        "Kupon Fırsatı",
+        "2 Adede %10"
+      ],
+      "images": [
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1749/prod/QC_ENRICHMENT/20250907/11/0e0dac54-a720-329d-9d6e-cb4272155941/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1748/prod/QC_ENRICHMENT/20250907/11/11f7c7cf-d996-31c3-a373-d4422de4d00b/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1748/prod/QC_ENRICHMENT/20250907/11/a3a45f4c-92a8-3c9a-9dcf-78881d41adb9/1_org_zoom.jpg"
+      ],
+      "localImages": [
+        "assets/products/982487538-0.webp",
+        "assets/products/982487538-1.webp",
+        "assets/products/982487538-2.webp"
+      ]
+    },
+    {
+      "id": 982484662,
+      "name": "El Emeği Epoksi Reçine Saksı / Dekoratif Obje (Çiçeksiz) - Kadın Tasarımı",
+      "brand": "SAF HOBİ",
+      "category": "Dekoratif Obje ve Biblo",
+      "url": "https://www.trendyol.com/saf-hobi/el-emegi-epoksi-recine-saksi-dekoratif-obje-ciceksiz-kadin-tasarimi-p-982484662",
+      "price": 400,
+      "originalPrice": null,
+      "priceText": "400",
+      "currency": "TL",
+      "rating": null,
+      "reviewCount": 0,
+      "freeCargo": true,
+      "badges": [
+        "Kargo Bedava",
+        "Kupon Fırsatı",
+        "2 Adede %10"
+      ],
+      "images": [
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1748/prod/QC_ENRICHMENT/20250907/11/945ac9a3-c7cc-3615-8aa8-2ebabfa03d8d/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1749/prod/QC_ENRICHMENT/20250907/11/503f1191-3a6b-30af-bf2d-c1c65f9060f8/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1749/prod/QC_ENRICHMENT/20250907/11/cba3ec87-c154-3b0b-8360-0e51bc229eff/1_org_zoom.jpg"
+      ],
+      "localImages": [
+        "assets/products/982484662-0.webp",
+        "assets/products/982484662-1.webp",
+        "assets/products/982484662-2.webp"
+      ]
+    },
+    {
+      "id": 979540686,
+      "name": "El Emeği Epoksi Reçine Saksı / Dekoratif Obje (Çiçeksiz) - Kadın Tasarımı",
+      "brand": "SAF HOBİ",
+      "category": "Dekoratif Obje ve Biblo",
+      "url": "https://www.trendyol.com/saf-hobi/el-emegi-epoksi-recine-saksi-dekoratif-obje-ciceksiz-kadin-tasarimi-p-979540686",
+      "price": 400,
+      "originalPrice": null,
+      "priceText": "400",
+      "currency": "TL",
+      "rating": null,
+      "reviewCount": 0,
+      "freeCargo": true,
+      "badges": [
+        "Kargo Bedava",
+        "Kupon Fırsatı",
+        "2 Adede %10"
+      ],
+      "images": [
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1750/prod/QC_ENRICHMENT/20250907/12/f84ecb33-4143-3824-aa05-8d201b0c7132/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1748/prod/QC_ENRICHMENT/20250907/12/df201752-6823-3e7d-a97c-3da82293614e/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1750/prod/QC_ENRICHMENT/20250907/12/98a6496f-c8be-3d36-a4e4-47032cd50f74/1_org_zoom.jpg"
+      ],
+      "localImages": [
+        "assets/products/979540686-0.webp",
+        "assets/products/979540686-1.webp",
+        "assets/products/979540686-2.webp"
       ]
     },
     {
@@ -1731,35 +1756,6 @@
         "assets/products/979532784-0.webp",
         "assets/products/979532784-1.webp",
         "assets/products/979532784-2.webp"
-      ]
-    },
-    {
-      "id": 979530660,
-      "name": "El Emeği Epoksi Reçine Saksı / Dekoratif Obje (Çiçeksiz) - Kadın Tasarımı",
-      "brand": "SAF HOBİ",
-      "category": "Dekoratif Obje ve Biblo",
-      "url": "https://www.trendyol.com/saf-hobi/el-emegi-epoksi-recine-saksi-dekoratif-obje-ciceksiz-kadin-tasarimi-p-979530660",
-      "price": 450,
-      "originalPrice": null,
-      "priceText": "450",
-      "currency": "TL",
-      "rating": null,
-      "reviewCount": 0,
-      "freeCargo": true,
-      "badges": [
-        "Kargo Bedava",
-        "Kupon Fırsatı",
-        "2 Adede %10"
-      ],
-      "images": [
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1750/prod/QC_ENRICHMENT/20250907/12/73c99be8-ddfe-3bc1-a98e-2d5798c639c2/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1748/prod/QC_ENRICHMENT/20250907/12/95274150-27a5-3bb1-8f51-8f695067bced/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1749/prod/QC_ENRICHMENT/20250907/12/f55fa12a-299b-31d1-9000-0a9677e6557a/1_org_zoom.jpg"
-      ],
-      "localImages": [
-        "assets/products/979530660-0.webp",
-        "assets/products/979530660-1.webp",
-        "assets/products/979530660-2.webp"
       ]
     },
     {
@@ -1908,6 +1904,35 @@
       ]
     },
     {
+      "id": 979512424,
+      "name": "El Emeği Epoksi Reçine Saksı / Dekoratif Obje (Çiçeksiz) - Kadın Tasarımı",
+      "brand": "SAF HOBİ",
+      "category": "Dekoratif Obje ve Biblo",
+      "url": "https://www.trendyol.com/saf-hobi/el-emegi-epoksi-recine-saksi-dekoratif-obje-ciceksiz-kadin-tasarimi-p-979512424",
+      "price": 450,
+      "originalPrice": null,
+      "priceText": "450",
+      "currency": "TL",
+      "rating": null,
+      "reviewCount": 0,
+      "freeCargo": true,
+      "badges": [
+        "Kargo Bedava",
+        "Kupon Fırsatı",
+        "2 Adede %10"
+      ],
+      "images": [
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1748/prod/QC_ENRICHMENT/20250907/12/b7a30943-b472-31df-bfcb-8a9e7fdc9fd6/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1748/prod/QC_ENRICHMENT/20250907/12/beda7efe-d55c-3085-a648-3bc19254b840/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1749/prod/QC_ENRICHMENT/20250907/12/d28deab0-915d-37f2-8551-d2f8f9602d20/1_org_zoom.jpg"
+      ],
+      "localImages": [
+        "assets/products/979512424-0.webp",
+        "assets/products/979512424-1.webp",
+        "assets/products/979512424-2.webp"
+      ]
+    },
+    {
       "id": 979525483,
       "name": "El Emeği Epoksi Reçine Saksı / Dekoratif Obje (Çiçeksiz) - Kadın Tasarımı",
       "brand": "SAF HOBİ",
@@ -1962,14 +1987,14 @@
       ]
     },
     {
-      "id": 1079323628,
+      "id": 1099565549,
       "name": "El Yapımı Epoksi Tasarım | Sevgiyle Hazırlanmış Hobi Ürünü | Benzersiz ve Özgün",
       "brand": "SAF HOBİ",
       "category": "Dekoratif Obje ve Biblo",
-      "url": "https://www.trendyol.com/saf-hobi/el-yapimi-epoksi-tasarim-sevgiyle-hazirlanmis-hobi-urunu-benzersiz-ve-ozgun-p-1079323628",
-      "price": 300,
+      "url": "https://www.trendyol.com/saf-hobi/el-yapimi-epoksi-tasarim-sevgiyle-hazirlanmis-hobi-urunu-benzersiz-ve-ozgun-p-1099565549",
+      "price": 150,
       "originalPrice": null,
-      "priceText": "300",
+      "priceText": "150",
       "currency": "TL",
       "rating": null,
       "reviewCount": 0,
@@ -1979,51 +2004,22 @@
         "2 Adede %10"
       ],
       "images": [
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1807/prod/QC_PREP/20260103/18/e4572618-4656-3ab0-a473-2a994ff41928/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1806/prod/QC_PREP/20260103/18/fdbfbc4e-ada6-354d-93f2-b996ab74d254/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1808/prod/QC_PREP/20260103/18/9fa2f6da-1df9-300e-9cfe-6491ef5db07c/1_org_zoom.jpg"
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1821/prod/QC_PREP/20260209/17/e4b64d2b-ae07-3fef-a1ae-9d95a45f6b71/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1822/prod/QC_PREP/20260209/17/3e710d5a-2ad7-39f5-a66e-6931ffeef972/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1823/prod/QC_PREP/20260209/17/a0a8b458-349b-3341-b409-10d171152774/1_org_zoom.jpg"
       ],
       "localImages": [
-        "assets/products/1079323628-0.webp",
-        "assets/products/1079323628-1.webp",
-        "assets/products/1079323628-2.webp"
+        "assets/products/1099565549-0.webp",
+        "assets/products/1099565549-1.webp",
+        "assets/products/1099565549-2.webp"
       ]
     },
     {
-      "id": 1093014752,
+      "id": 1097987293,
       "name": "El Yapımı Epoksi Tasarım | Sevgiyle Hazırlanmış Hobi Ürünü | Benzersiz ve Özgün",
       "brand": "SAF HOBİ",
       "category": "Dekoratif Obje ve Biblo",
-      "url": "https://www.trendyol.com/saf-hobi/el-yapimi-epoksi-tasarim-sevgiyle-hazirlanmis-hobi-urunu-benzersiz-ve-ozgun-p-1093014752",
-      "price": 400,
-      "originalPrice": null,
-      "priceText": "400",
-      "currency": "TL",
-      "rating": null,
-      "reviewCount": 0,
-      "freeCargo": true,
-      "badges": [
-        "Kargo Bedava",
-        "Kupon Fırsatı",
-        "2 Adede %10"
-      ],
-      "images": [
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1816/prod/QC_PREP/20260127/23/99029953-af65-3bfe-9a1c-4a8772c7bc4d/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1816/prod/QC_PREP/20260127/23/cac6ee0c-54cd-383a-b23a-b4552800cd5c/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1817/prod/QC_PREP/20260127/23/dbd9091a-28a7-308a-99e4-6441149c8105/1_org_zoom.jpg"
-      ],
-      "localImages": [
-        "assets/products/1093014752-0.webp",
-        "assets/products/1093014752-1.webp",
-        "assets/products/1093014752-2.webp"
-      ]
-    },
-    {
-      "id": 1093012552,
-      "name": "El Yapımı Epoksi Tasarım | Sevgiyle Hazırlanmış Hobi Ürünü | Benzersiz ve Özgün",
-      "brand": "SAF HOBİ",
-      "category": "Dekoratif Obje ve Biblo",
-      "url": "https://www.trendyol.com/saf-hobi/el-yapimi-epoksi-tasarim-sevgiyle-hazirlanmis-hobi-urunu-benzersiz-ve-ozgun-p-1093012552",
+      "url": "https://www.trendyol.com/saf-hobi/el-yapimi-epoksi-tasarim-sevgiyle-hazirlanmis-hobi-urunu-benzersiz-ve-ozgun-p-1097987293",
       "price": 500,
       "originalPrice": null,
       "priceText": "500",
@@ -2037,14 +2033,43 @@
         "2 Adede %10"
       ],
       "images": [
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1815/prod/QC_PREP/20260127/23/16f05c41-11ae-3900-b6ea-6fc6d0175f03/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1815/prod/QC_PREP/20260127/23/dc18ea59-44d0-3c2f-a841-73ede6e83507/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1816/prod/QC_PREP/20260127/23/cb151967-c787-317a-84ae-0cf466691a48/1_org_zoom.jpg"
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1823/prod/QC_PREP/20260206/13/afa51099-7f83-3089-b248-2b1306af5d1f/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1822/prod/QC_PREP/20260206/13/7036c4e2-3ea6-3971-b6ea-3e8900ad91cb/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1821/prod/QC_PREP/20260206/13/9b36f707-254c-3df8-8aaa-7499116af6ed/1_org_zoom.jpg"
       ],
       "localImages": [
-        "assets/products/1093012552-0.webp",
-        "assets/products/1093012552-1.webp",
-        "assets/products/1093012552-2.webp"
+        "assets/products/1097987293-0.webp",
+        "assets/products/1097987293-1.webp",
+        "assets/products/1097987293-2.webp"
+      ]
+    },
+    {
+      "id": 1093013756,
+      "name": "El Yapımı Epoksi Tasarım | Sevgiyle Hazırlanmış Hobi Ürünü | Benzersiz ve Özgün",
+      "brand": "SAF HOBİ",
+      "category": "Dekoratif Obje ve Biblo",
+      "url": "https://www.trendyol.com/saf-hobi/el-yapimi-epoksi-tasarim-sevgiyle-hazirlanmis-hobi-urunu-benzersiz-ve-ozgun-p-1093013756",
+      "price": 500,
+      "originalPrice": null,
+      "priceText": "500",
+      "currency": "TL",
+      "rating": null,
+      "reviewCount": 0,
+      "freeCargo": true,
+      "badges": [
+        "Kargo Bedava",
+        "Kupon Fırsatı",
+        "2 Adede %10"
+      ],
+      "images": [
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1815/prod/QC_PREP/20260127/23/feef0c1f-de51-332b-9fce-cf70da73310f/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1816/prod/QC_PREP/20260127/23/e66f5dc3-4ed0-3955-8895-66799c476f69/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1815/prod/QC_PREP/20260127/23/11f1f607-35c6-37c9-89d1-4d5a9469f692/1_org_zoom.jpg"
+      ],
+      "localImages": [
+        "assets/products/1093013756-0.webp",
+        "assets/products/1093013756-1.webp",
+        "assets/products/1093013756-2.webp"
       ]
     },
     {
@@ -2077,6 +2102,35 @@
       ]
     },
     {
+      "id": 1093014752,
+      "name": "El Yapımı Epoksi Tasarım | Sevgiyle Hazırlanmış Hobi Ürünü | Benzersiz ve Özgün",
+      "brand": "SAF HOBİ",
+      "category": "Dekoratif Obje ve Biblo",
+      "url": "https://www.trendyol.com/saf-hobi/el-yapimi-epoksi-tasarim-sevgiyle-hazirlanmis-hobi-urunu-benzersiz-ve-ozgun-p-1093014752",
+      "price": 400,
+      "originalPrice": null,
+      "priceText": "400",
+      "currency": "TL",
+      "rating": null,
+      "reviewCount": 0,
+      "freeCargo": true,
+      "badges": [
+        "Kargo Bedava",
+        "Kupon Fırsatı",
+        "2 Adede %10"
+      ],
+      "images": [
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1816/prod/QC_PREP/20260127/23/99029953-af65-3bfe-9a1c-4a8772c7bc4d/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1816/prod/QC_PREP/20260127/23/cac6ee0c-54cd-383a-b23a-b4552800cd5c/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1817/prod/QC_PREP/20260127/23/dbd9091a-28a7-308a-99e4-6441149c8105/1_org_zoom.jpg"
+      ],
+      "localImages": [
+        "assets/products/1093014752-0.webp",
+        "assets/products/1093014752-1.webp",
+        "assets/products/1093014752-2.webp"
+      ]
+    },
+    {
       "id": 1098023852,
       "name": "El Yapımı Epoksi Tasarım | Sevgiyle Hazırlanmış Hobi Ürünü | Benzersiz ve Özgün",
       "brand": "SAF HOBİ",
@@ -2103,116 +2157,6 @@
         "assets/products/1098023852-0.webp",
         "assets/products/1098023852-1.webp",
         "assets/products/1098023852-2.webp"
-      ]
-    },
-    {
-      "id": 1099565890,
-      "name": "El Yapımı Epoksi Tasarım | Sevgiyle Hazırlanmış Hobi Ürünü | Benzersiz ve Özgün",
-      "brand": "SAF HOBİ",
-      "category": "Dekoratif Obje ve Biblo",
-      "url": "https://www.trendyol.com/saf-hobi/el-yapimi-epoksi-tasarim-sevgiyle-hazirlanmis-hobi-urunu-benzersiz-ve-ozgun-p-1099565890",
-      "price": 150,
-      "originalPrice": null,
-      "priceText": "150",
-      "currency": "TL",
-      "rating": null,
-      "reviewCount": 0,
-      "freeCargo": false,
-      "badges": [
-        "Kupon Fırsatı",
-        "2 Adede %10"
-      ],
-      "images": [
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1823/prod/QC_PREP/20260209/17/32549027-686b-3d48-b0b0-590886c39838/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1823/prod/QC_PREP/20260209/17/1019a360-0002-3baf-abc6-e497207267bd/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1823/prod/QC_PREP/20260209/17/8a3258c3-70b8-38c3-ba04-45ae4f1a934e/1_org_zoom.jpg"
-      ],
-      "localImages": [
-        "assets/products/1099565890-0.webp",
-        "assets/products/1099565890-1.webp",
-        "assets/products/1099565890-2.webp"
-      ]
-    },
-    {
-      "id": 1099572458,
-      "name": "El Yapımı Epoksi Tasarım | Sevgiyle Hazırlanmış Hobi Ürünü | Benzersiz ve Özgün",
-      "brand": "SAF HOBİ",
-      "category": "Dekoratif Obje ve Biblo",
-      "url": "https://www.trendyol.com/saf-hobi/el-yapimi-epoksi-tasarim-sevgiyle-hazirlanmis-hobi-urunu-benzersiz-ve-ozgun-p-1099572458",
-      "price": 150,
-      "originalPrice": null,
-      "priceText": "150",
-      "currency": "TL",
-      "rating": null,
-      "reviewCount": 0,
-      "freeCargo": false,
-      "badges": [
-        "Kupon Fırsatı",
-        "2 Adede %10"
-      ],
-      "images": [
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1821/prod/QC_PREP/20260209/17/2159758f-1f25-3ac0-a5a8-97b76570b54f/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1823/prod/QC_PREP/20260209/17/e2cc1075-d1bf-3b87-9186-48d567dc69d7/1_org_zoom.jpg"
-      ],
-      "localImages": [
-        "assets/products/1099572458-0.webp",
-        "assets/products/1099572458-1.webp"
-      ]
-    },
-    {
-      "id": 1099565549,
-      "name": "El Yapımı Epoksi Tasarım | Sevgiyle Hazırlanmış Hobi Ürünü | Benzersiz ve Özgün",
-      "brand": "SAF HOBİ",
-      "category": "Dekoratif Obje ve Biblo",
-      "url": "https://www.trendyol.com/saf-hobi/el-yapimi-epoksi-tasarim-sevgiyle-hazirlanmis-hobi-urunu-benzersiz-ve-ozgun-p-1099565549",
-      "price": 150,
-      "originalPrice": null,
-      "priceText": "150",
-      "currency": "TL",
-      "rating": null,
-      "reviewCount": 0,
-      "freeCargo": false,
-      "badges": [
-        "Kupon Fırsatı",
-        "2 Adede %10"
-      ],
-      "images": [
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1821/prod/QC_PREP/20260209/17/e4b64d2b-ae07-3fef-a1ae-9d95a45f6b71/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1822/prod/QC_PREP/20260209/17/3e710d5a-2ad7-39f5-a66e-6931ffeef972/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1823/prod/QC_PREP/20260209/17/a0a8b458-349b-3341-b409-10d171152774/1_org_zoom.jpg"
-      ],
-      "localImages": [
-        "assets/products/1099565549-0.webp",
-        "assets/products/1099565549-1.webp",
-        "assets/products/1099565549-2.webp"
-      ]
-    },
-    {
-      "id": 1099565545,
-      "name": "El Yapımı Epoksi Tasarım | Sevgiyle Hazırlanmış Hobi Ürünü | Benzersiz ve Özgün",
-      "brand": "SAF HOBİ",
-      "category": "Dekoratif Obje ve Biblo",
-      "url": "https://www.trendyol.com/saf-hobi/el-yapimi-epoksi-tasarim-sevgiyle-hazirlanmis-hobi-urunu-benzersiz-ve-ozgun-p-1099565545",
-      "price": 150,
-      "originalPrice": null,
-      "priceText": "150",
-      "currency": "TL",
-      "rating": null,
-      "reviewCount": 0,
-      "freeCargo": false,
-      "badges": [
-        "Kupon Fırsatı",
-        "2 Adede %10"
-      ],
-      "images": [
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1821/prod/QC_PREP/20260209/17/22a41063-1d95-30fe-8558-59a4e242603d/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1823/prod/QC_PREP/20260209/17/629f0d0e-11cc-3646-adea-934ce8d215ef/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1821/prod/QC_PREP/20260209/17/eabd89a9-13f2-3710-8aba-0a8ebd57cfe3/1_org_zoom.jpg"
-      ],
-      "localImages": [
-        "assets/products/1099565545-0.webp",
-        "assets/products/1099565545-1.webp",
-        "assets/products/1099565545-2.webp"
       ]
     },
     {
@@ -2244,14 +2188,14 @@
       ]
     },
     {
-      "id": 1082321147,
+      "id": 1099565890,
       "name": "El Yapımı Epoksi Tasarım | Sevgiyle Hazırlanmış Hobi Ürünü | Benzersiz ve Özgün",
       "brand": "SAF HOBİ",
       "category": "Dekoratif Obje ve Biblo",
-      "url": "https://www.trendyol.com/saf-hobi/el-yapimi-epoksi-tasarim-sevgiyle-hazirlanmis-hobi-urunu-benzersiz-ve-ozgun-p-1082321147",
-      "price": 250,
+      "url": "https://www.trendyol.com/saf-hobi/el-yapimi-epoksi-tasarim-sevgiyle-hazirlanmis-hobi-urunu-benzersiz-ve-ozgun-p-1099565890",
+      "price": 150,
       "originalPrice": null,
-      "priceText": "250",
+      "priceText": "150",
       "currency": "TL",
       "rating": null,
       "reviewCount": 0,
@@ -2261,14 +2205,96 @@
         "2 Adede %10"
       ],
       "images": [
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1810/prod/QC_PREP/20260109/21/83b3be93-5531-352a-849c-88d11b5b111f/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1809/prod/QC_PREP/20260109/21/bd3c9bd5-bd4a-304f-ac3b-8970d6a72d4c/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1811/prod/QC_PREP/20260109/21/adea9901-eb30-3056-880c-af5c089e4b33/1_org_zoom.jpg"
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1823/prod/QC_PREP/20260209/17/32549027-686b-3d48-b0b0-590886c39838/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1823/prod/QC_PREP/20260209/17/1019a360-0002-3baf-abc6-e497207267bd/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1823/prod/QC_PREP/20260209/17/8a3258c3-70b8-38c3-ba04-45ae4f1a934e/1_org_zoom.jpg"
       ],
       "localImages": [
-        "assets/products/1082321147-0.webp",
-        "assets/products/1082321147-1.webp",
-        "assets/products/1082321147-2.webp"
+        "assets/products/1099565890-0.webp",
+        "assets/products/1099565890-1.webp",
+        "assets/products/1099565890-2.webp"
+      ]
+    },
+    {
+      "id": 1099565545,
+      "name": "El Yapımı Epoksi Tasarım | Sevgiyle Hazırlanmış Hobi Ürünü | Benzersiz ve Özgün",
+      "brand": "SAF HOBİ",
+      "category": "Dekoratif Obje ve Biblo",
+      "url": "https://www.trendyol.com/saf-hobi/el-yapimi-epoksi-tasarim-sevgiyle-hazirlanmis-hobi-urunu-benzersiz-ve-ozgun-p-1099565545",
+      "price": 150,
+      "originalPrice": null,
+      "priceText": "150",
+      "currency": "TL",
+      "rating": null,
+      "reviewCount": 0,
+      "freeCargo": false,
+      "badges": [
+        "Kupon Fırsatı",
+        "2 Adede %10"
+      ],
+      "images": [
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1821/prod/QC_PREP/20260209/17/22a41063-1d95-30fe-8558-59a4e242603d/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1823/prod/QC_PREP/20260209/17/629f0d0e-11cc-3646-adea-934ce8d215ef/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1821/prod/QC_PREP/20260209/17/eabd89a9-13f2-3710-8aba-0a8ebd57cfe3/1_org_zoom.jpg"
+      ],
+      "localImages": [
+        "assets/products/1099565545-0.webp",
+        "assets/products/1099565545-1.webp",
+        "assets/products/1099565545-2.webp"
+      ]
+    },
+    {
+      "id": 1099572458,
+      "name": "El Yapımı Epoksi Tasarım | Sevgiyle Hazırlanmış Hobi Ürünü | Benzersiz ve Özgün",
+      "brand": "SAF HOBİ",
+      "category": "Dekoratif Obje ve Biblo",
+      "url": "https://www.trendyol.com/saf-hobi/el-yapimi-epoksi-tasarim-sevgiyle-hazirlanmis-hobi-urunu-benzersiz-ve-ozgun-p-1099572458",
+      "price": 150,
+      "originalPrice": null,
+      "priceText": "150",
+      "currency": "TL",
+      "rating": null,
+      "reviewCount": 0,
+      "freeCargo": false,
+      "badges": [
+        "Kupon Fırsatı",
+        "2 Adede %10"
+      ],
+      "images": [
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1821/prod/QC_PREP/20260209/17/2159758f-1f25-3ac0-a5a8-97b76570b54f/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1823/prod/QC_PREP/20260209/17/e2cc1075-d1bf-3b87-9186-48d567dc69d7/1_org_zoom.jpg"
+      ],
+      "localImages": [
+        "assets/products/1099572458-0.webp",
+        "assets/products/1099572458-1.webp"
+      ]
+    },
+    {
+      "id": 1079323628,
+      "name": "El Yapımı Epoksi Tasarım | Sevgiyle Hazırlanmış Hobi Ürünü | Benzersiz ve Özgün",
+      "brand": "SAF HOBİ",
+      "category": "Dekoratif Obje ve Biblo",
+      "url": "https://www.trendyol.com/saf-hobi/el-yapimi-epoksi-tasarim-sevgiyle-hazirlanmis-hobi-urunu-benzersiz-ve-ozgun-p-1079323628",
+      "price": 300,
+      "originalPrice": null,
+      "priceText": "300",
+      "currency": "TL",
+      "rating": null,
+      "reviewCount": 0,
+      "freeCargo": false,
+      "badges": [
+        "Kupon Fırsatı",
+        "2 Adede %10"
+      ],
+      "images": [
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1807/prod/QC_PREP/20260103/18/e4572618-4656-3ab0-a473-2a994ff41928/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1806/prod/QC_PREP/20260103/18/fdbfbc4e-ada6-354d-93f2-b996ab74d254/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1808/prod/QC_PREP/20260103/18/9fa2f6da-1df9-300e-9cfe-6491ef5db07c/1_org_zoom.jpg"
+      ],
+      "localImages": [
+        "assets/products/1079323628-0.webp",
+        "assets/products/1079323628-1.webp",
+        "assets/products/1079323628-2.webp"
       ]
     },
     {
@@ -2298,6 +2324,34 @@
         "assets/products/1079324367-0.webp",
         "assets/products/1079324367-1.webp",
         "assets/products/1079324367-2.webp"
+      ]
+    },
+    {
+      "id": 1082321147,
+      "name": "El Yapımı Epoksi Tasarım | Sevgiyle Hazırlanmış Hobi Ürünü | Benzersiz ve Özgün",
+      "brand": "SAF HOBİ",
+      "category": "Dekoratif Obje ve Biblo",
+      "url": "https://www.trendyol.com/saf-hobi/el-yapimi-epoksi-tasarim-sevgiyle-hazirlanmis-hobi-urunu-benzersiz-ve-ozgun-p-1082321147",
+      "price": 250,
+      "originalPrice": null,
+      "priceText": "250",
+      "currency": "TL",
+      "rating": null,
+      "reviewCount": 0,
+      "freeCargo": false,
+      "badges": [
+        "Kupon Fırsatı",
+        "2 Adede %10"
+      ],
+      "images": [
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1810/prod/QC_PREP/20260109/21/83b3be93-5531-352a-849c-88d11b5b111f/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1809/prod/QC_PREP/20260109/21/bd3c9bd5-bd4a-304f-ac3b-8970d6a72d4c/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1811/prod/QC_PREP/20260109/21/adea9901-eb30-3056-880c-af5c089e4b33/1_org_zoom.jpg"
+      ],
+      "localImages": [
+        "assets/products/1082321147-0.webp",
+        "assets/products/1082321147-1.webp",
+        "assets/products/1082321147-2.webp"
       ]
     },
     {
@@ -2444,122 +2498,6 @@
       ]
     },
     {
-      "id": 1070922058,
-      "name": "El Yapımı Epoksi Tasarım | Sevgiyle Hazırlanmış Hobi Ürünü | Benzersiz ve Özgün",
-      "brand": "SAF HOBİ",
-      "category": "Dekoratif Obje ve Biblo",
-      "url": "https://www.trendyol.com/saf-hobi/el-yapimi-epoksi-tasarim-sevgiyle-hazirlanmis-hobi-urunu-benzersiz-ve-ozgun-p-1070922058",
-      "price": 450,
-      "originalPrice": null,
-      "priceText": "450",
-      "currency": "TL",
-      "rating": null,
-      "reviewCount": 0,
-      "freeCargo": true,
-      "badges": [
-        "Kargo Bedava",
-        "Kupon Fırsatı",
-        "2 Adede %10"
-      ],
-      "images": [
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1801/prod/QC_PREP/20251216/15/6bf65d0d-c1a8-3123-8771-e959eecde73f/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1800/prod/QC_PREP/20251216/15/b3a2ed4a-2aae-3f69-ad29-8d4584edb940/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1800/prod/QC_PREP/20251216/15/51e07076-72d8-373e-8e68-0116857060e1/1_org_zoom.jpg"
-      ],
-      "localImages": [
-        "assets/products/1070922058-0.webp",
-        "assets/products/1070922058-1.webp",
-        "assets/products/1070922058-2.webp"
-      ]
-    },
-    {
-      "id": 1065915531,
-      "name": "El Yapımı Epoksi Tasarım | Sevgiyle Hazırlanmış Hobi Ürünü | Benzersiz ve Özgün",
-      "brand": "SAF HOBİ",
-      "category": "Dekoratif Obje ve Biblo",
-      "url": "https://www.trendyol.com/saf-hobi/el-yapimi-epoksi-tasarim-sevgiyle-hazirlanmis-hobi-urunu-benzersiz-ve-ozgun-p-1065915531",
-      "price": 400,
-      "originalPrice": null,
-      "priceText": "400",
-      "currency": "TL",
-      "rating": null,
-      "reviewCount": 0,
-      "freeCargo": true,
-      "badges": [
-        "Kargo Bedava",
-        "Kupon Fırsatı",
-        "2 Adede %10"
-      ],
-      "images": [
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1798/prod/QC_PREP/20251212/18/f02c5d77-feb1-34cf-9e67-3a6e633789b8/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1797/prod/QC_PREP/20251212/18/d654067f-f2c8-3d72-954a-4ea31d282119/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1798/prod/QC_PREP/20251212/18/35ac4f1c-a79c-3caf-8572-119197b0197a/1_org_zoom.jpg"
-      ],
-      "localImages": [
-        "assets/products/1065915531-0.webp",
-        "assets/products/1065915531-1.webp",
-        "assets/products/1065915531-2.webp"
-      ]
-    },
-    {
-      "id": 1082320758,
-      "name": "El Yapımı Epoksi Tasarım | Sevgiyle Hazırlanmış Hobi Ürünü | Benzersiz ve Özgün",
-      "brand": "SAF HOBİ",
-      "category": "Dekoratif Obje ve Biblo",
-      "url": "https://www.trendyol.com/saf-hobi/el-yapimi-epoksi-tasarim-sevgiyle-hazirlanmis-hobi-urunu-benzersiz-ve-ozgun-p-1082320758",
-      "price": 500,
-      "originalPrice": null,
-      "priceText": "500",
-      "currency": "TL",
-      "rating": null,
-      "reviewCount": 0,
-      "freeCargo": true,
-      "badges": [
-        "Kargo Bedava",
-        "Kupon Fırsatı",
-        "2 Adede %10"
-      ],
-      "images": [
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1811/prod/QC_PREP/20260109/21/00c94d3c-c90b-352e-9b0a-b9060ce2abd3/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1810/prod/QC_PREP/20260109/21/46149542-342e-3075-82fc-43a4e90dc127/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1811/prod/QC_PREP/20260109/21/94996520-d24f-3455-8f21-d7212a0ed5dc/1_org_zoom.jpg"
-      ],
-      "localImages": [
-        "assets/products/1082320758-0.webp",
-        "assets/products/1082320758-1.webp",
-        "assets/products/1082320758-2.webp"
-      ]
-    },
-    {
-      "id": 1070922101,
-      "name": "El Yapımı Epoksi Tasarım | Sevgiyle Hazırlanmış Hobi Ürünü | Benzersiz ve Özgün",
-      "brand": "SAF HOBİ",
-      "category": "Dekoratif Obje ve Biblo",
-      "url": "https://www.trendyol.com/saf-hobi/el-yapimi-epoksi-tasarim-sevgiyle-hazirlanmis-hobi-urunu-benzersiz-ve-ozgun-p-1070922101",
-      "price": 450,
-      "originalPrice": null,
-      "priceText": "450",
-      "currency": "TL",
-      "rating": null,
-      "reviewCount": 0,
-      "freeCargo": true,
-      "badges": [
-        "Kargo Bedava",
-        "Kupon Fırsatı",
-        "2 Adede %10"
-      ],
-      "images": [
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1801/prod/QC_PREP/20251216/15/aeb38b47-6888-3c07-a173-336bfac5fa2e/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1801/prod/QC_PREP/20251216/15/e459874f-94d1-3792-9d65-08640a03dbb2/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1800/prod/QC_PREP/20251216/15/55f12531-9cc9-3f99-a878-e387c2c57364/1_org_zoom.jpg"
-      ],
-      "localImages": [
-        "assets/products/1070922101-0.webp",
-        "assets/products/1070922101-1.webp",
-        "assets/products/1070922101-2.webp"
-      ]
-    },
-    {
       "id": 1079323898,
       "name": "El Yapımı Epoksi Tasarım | Sevgiyle Hazırlanmış Hobi Ürünü | Benzersiz ve Özgün",
       "brand": "SAF HOBİ",
@@ -2611,6 +2549,35 @@
       ],
       "localImages": [
         "assets/products/1098026501-0.webp"
+      ]
+    },
+    {
+      "id": 1065915531,
+      "name": "El Yapımı Epoksi Tasarım | Sevgiyle Hazırlanmış Hobi Ürünü | Benzersiz ve Özgün",
+      "brand": "SAF HOBİ",
+      "category": "Dekoratif Obje ve Biblo",
+      "url": "https://www.trendyol.com/saf-hobi/el-yapimi-epoksi-tasarim-sevgiyle-hazirlanmis-hobi-urunu-benzersiz-ve-ozgun-p-1065915531",
+      "price": 400,
+      "originalPrice": null,
+      "priceText": "400",
+      "currency": "TL",
+      "rating": null,
+      "reviewCount": 0,
+      "freeCargo": true,
+      "badges": [
+        "Kargo Bedava",
+        "Kupon Fırsatı",
+        "2 Adede %10"
+      ],
+      "images": [
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1798/prod/QC_PREP/20251212/18/f02c5d77-feb1-34cf-9e67-3a6e633789b8/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1797/prod/QC_PREP/20251212/18/d654067f-f2c8-3d72-954a-4ea31d282119/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1798/prod/QC_PREP/20251212/18/35ac4f1c-a79c-3caf-8572-119197b0197a/1_org_zoom.jpg"
+      ],
+      "localImages": [
+        "assets/products/1065915531-0.webp",
+        "assets/products/1065915531-1.webp",
+        "assets/products/1065915531-2.webp"
       ]
     },
     {
@@ -2672,11 +2639,11 @@
       ]
     },
     {
-      "id": 1093015204,
+      "id": 1097991051,
       "name": "El Yapımı Epoksi Tasarım | Sevgiyle Hazırlanmış Hobi Ürünü | Benzersiz ve Özgün",
       "brand": "SAF HOBİ",
       "category": "Dekoratif Obje ve Biblo",
-      "url": "https://www.trendyol.com/saf-hobi/el-yapimi-epoksi-tasarim-sevgiyle-hazirlanmis-hobi-urunu-benzersiz-ve-ozgun-p-1093015204",
+      "url": "https://www.trendyol.com/saf-hobi/el-yapimi-epoksi-tasarim-sevgiyle-hazirlanmis-hobi-urunu-benzersiz-ve-ozgun-p-1097991051",
       "price": 500,
       "originalPrice": null,
       "priceText": "500",
@@ -2690,43 +2657,14 @@
         "2 Adede %10"
       ],
       "images": [
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1817/prod/QC_PREP/20260127/23/9f9a6eda-e9ed-3f33-ae01-dfd87335802e/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1816/prod/QC_PREP/20260127/23/ce6dc010-a809-3f57-a6b0-850692621a20/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1816/prod/QC_PREP/20260127/23/ec838ca6-2ae3-3b6a-b927-72f106e93e6b/1_org_zoom.jpg"
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1821/prod/QC_PREP/20260206/13/fce6a021-a74a-37a5-acd4-96cbae0142c7/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1821/prod/QC_PREP/20260206/13/69754464-82ea-3990-8219-457e0904889f/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1821/prod/QC_PREP/20260206/13/12ca2983-a26a-38ba-b0a6-8244a99e5806/1_org_zoom.jpg"
       ],
       "localImages": [
-        "assets/products/1093015204-0.webp",
-        "assets/products/1093015204-1.webp",
-        "assets/products/1093015204-2.webp"
-      ]
-    },
-    {
-      "id": 1093013263,
-      "name": "El Yapımı Epoksi Tasarım | Sevgiyle Hazırlanmış Hobi Ürünü | Benzersiz ve Özgün",
-      "brand": "SAF HOBİ",
-      "category": "Dekoratif Obje ve Biblo",
-      "url": "https://www.trendyol.com/saf-hobi/el-yapimi-epoksi-tasarim-sevgiyle-hazirlanmis-hobi-urunu-benzersiz-ve-ozgun-p-1093013263",
-      "price": 500,
-      "originalPrice": null,
-      "priceText": "500",
-      "currency": "TL",
-      "rating": null,
-      "reviewCount": 0,
-      "freeCargo": true,
-      "badges": [
-        "Kargo Bedava",
-        "Kupon Fırsatı",
-        "2 Adede %10"
-      ],
-      "images": [
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1817/prod/QC_PREP/20260127/23/b6e40e33-14d8-3979-9b8a-c51b376e4cb6/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1816/prod/QC_PREP/20260127/23/5a79a625-42cd-398d-84e2-940f656c6ddf/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1817/prod/QC_PREP/20260127/23/2e0a0cbc-b06f-3641-b963-ad53f55c9535/1_org_zoom.jpg"
-      ],
-      "localImages": [
-        "assets/products/1093013263-0.webp",
-        "assets/products/1093013263-1.webp",
-        "assets/products/1093013263-2.webp"
+        "assets/products/1097991051-0.webp",
+        "assets/products/1097991051-1.webp",
+        "assets/products/1097991051-2.webp"
       ]
     },
     {
@@ -2756,35 +2694,6 @@
         "assets/products/1099569888-0.webp",
         "assets/products/1099569888-1.webp",
         "assets/products/1099569888-2.webp"
-      ]
-    },
-    {
-      "id": 1097993833,
-      "name": "El Yapımı Epoksi Tasarım | Sevgiyle Hazırlanmış Hobi Ürünü | Benzersiz ve Özgün",
-      "brand": "SAF HOBİ",
-      "category": "Dekoratif Obje ve Biblo",
-      "url": "https://www.trendyol.com/saf-hobi/el-yapimi-epoksi-tasarim-sevgiyle-hazirlanmis-hobi-urunu-benzersiz-ve-ozgun-p-1097993833",
-      "price": 500,
-      "originalPrice": null,
-      "priceText": "500",
-      "currency": "TL",
-      "rating": null,
-      "reviewCount": 0,
-      "freeCargo": true,
-      "badges": [
-        "Kargo Bedava",
-        "Kupon Fırsatı",
-        "2 Adede %10"
-      ],
-      "images": [
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1823/prod/QC_PREP/20260206/13/8dd9e6b6-033c-3516-b0c6-eced05aee41a/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1823/prod/QC_PREP/20260206/13/5430a72e-93b6-351e-8366-a4c115881053/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1823/prod/QC_PREP/20260206/13/94643a1f-5a4e-3132-801f-b34af797375a/1_org_zoom.jpg"
-      ],
-      "localImages": [
-        "assets/products/1097993833-0.webp",
-        "assets/products/1097993833-1.webp",
-        "assets/products/1097993833-2.webp"
       ]
     },
     {
@@ -2846,64 +2755,6 @@
       ]
     },
     {
-      "id": 1097987293,
-      "name": "El Yapımı Epoksi Tasarım | Sevgiyle Hazırlanmış Hobi Ürünü | Benzersiz ve Özgün",
-      "brand": "SAF HOBİ",
-      "category": "Dekoratif Obje ve Biblo",
-      "url": "https://www.trendyol.com/saf-hobi/el-yapimi-epoksi-tasarim-sevgiyle-hazirlanmis-hobi-urunu-benzersiz-ve-ozgun-p-1097987293",
-      "price": 500,
-      "originalPrice": null,
-      "priceText": "500",
-      "currency": "TL",
-      "rating": null,
-      "reviewCount": 0,
-      "freeCargo": true,
-      "badges": [
-        "Kargo Bedava",
-        "Kupon Fırsatı",
-        "2 Adede %10"
-      ],
-      "images": [
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1823/prod/QC_PREP/20260206/13/afa51099-7f83-3089-b248-2b1306af5d1f/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1822/prod/QC_PREP/20260206/13/7036c4e2-3ea6-3971-b6ea-3e8900ad91cb/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1821/prod/QC_PREP/20260206/13/9b36f707-254c-3df8-8aaa-7499116af6ed/1_org_zoom.jpg"
-      ],
-      "localImages": [
-        "assets/products/1097987293-0.webp",
-        "assets/products/1097987293-1.webp",
-        "assets/products/1097987293-2.webp"
-      ]
-    },
-    {
-      "id": 1097991051,
-      "name": "El Yapımı Epoksi Tasarım | Sevgiyle Hazırlanmış Hobi Ürünü | Benzersiz ve Özgün",
-      "brand": "SAF HOBİ",
-      "category": "Dekoratif Obje ve Biblo",
-      "url": "https://www.trendyol.com/saf-hobi/el-yapimi-epoksi-tasarim-sevgiyle-hazirlanmis-hobi-urunu-benzersiz-ve-ozgun-p-1097991051",
-      "price": 500,
-      "originalPrice": null,
-      "priceText": "500",
-      "currency": "TL",
-      "rating": null,
-      "reviewCount": 0,
-      "freeCargo": true,
-      "badges": [
-        "Kargo Bedava",
-        "Kupon Fırsatı",
-        "2 Adede %10"
-      ],
-      "images": [
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1821/prod/QC_PREP/20260206/13/fce6a021-a74a-37a5-acd4-96cbae0142c7/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1821/prod/QC_PREP/20260206/13/69754464-82ea-3990-8219-457e0904889f/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1821/prod/QC_PREP/20260206/13/12ca2983-a26a-38ba-b0a6-8244a99e5806/1_org_zoom.jpg"
-      ],
-      "localImages": [
-        "assets/products/1097991051-0.webp",
-        "assets/products/1097991051-1.webp",
-        "assets/products/1097991051-2.webp"
-      ]
-    },
-    {
       "id": 1079323828,
       "name": "El Yapımı Epoksi Tasarım | Sevgiyle Hazırlanmış Hobi Ürünü | Benzersiz ve Özgün",
       "brand": "SAF HOBİ",
@@ -2930,6 +2781,64 @@
         "assets/products/1079323828-0.webp",
         "assets/products/1079323828-1.webp",
         "assets/products/1079323828-2.webp"
+      ]
+    },
+    {
+      "id": 1097993833,
+      "name": "El Yapımı Epoksi Tasarım | Sevgiyle Hazırlanmış Hobi Ürünü | Benzersiz ve Özgün",
+      "brand": "SAF HOBİ",
+      "category": "Dekoratif Obje ve Biblo",
+      "url": "https://www.trendyol.com/saf-hobi/el-yapimi-epoksi-tasarim-sevgiyle-hazirlanmis-hobi-urunu-benzersiz-ve-ozgun-p-1097993833",
+      "price": 500,
+      "originalPrice": null,
+      "priceText": "500",
+      "currency": "TL",
+      "rating": null,
+      "reviewCount": 0,
+      "freeCargo": true,
+      "badges": [
+        "Kargo Bedava",
+        "Kupon Fırsatı",
+        "2 Adede %10"
+      ],
+      "images": [
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1823/prod/QC_PREP/20260206/13/8dd9e6b6-033c-3516-b0c6-eced05aee41a/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1823/prod/QC_PREP/20260206/13/5430a72e-93b6-351e-8366-a4c115881053/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1823/prod/QC_PREP/20260206/13/94643a1f-5a4e-3132-801f-b34af797375a/1_org_zoom.jpg"
+      ],
+      "localImages": [
+        "assets/products/1097993833-0.webp",
+        "assets/products/1097993833-1.webp",
+        "assets/products/1097993833-2.webp"
+      ]
+    },
+    {
+      "id": 1082320758,
+      "name": "El Yapımı Epoksi Tasarım | Sevgiyle Hazırlanmış Hobi Ürünü | Benzersiz ve Özgün",
+      "brand": "SAF HOBİ",
+      "category": "Dekoratif Obje ve Biblo",
+      "url": "https://www.trendyol.com/saf-hobi/el-yapimi-epoksi-tasarim-sevgiyle-hazirlanmis-hobi-urunu-benzersiz-ve-ozgun-p-1082320758",
+      "price": 500,
+      "originalPrice": null,
+      "priceText": "500",
+      "currency": "TL",
+      "rating": null,
+      "reviewCount": 0,
+      "freeCargo": true,
+      "badges": [
+        "Kargo Bedava",
+        "Kupon Fırsatı",
+        "2 Adede %10"
+      ],
+      "images": [
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1811/prod/QC_PREP/20260109/21/00c94d3c-c90b-352e-9b0a-b9060ce2abd3/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1810/prod/QC_PREP/20260109/21/46149542-342e-3075-82fc-43a4e90dc127/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1811/prod/QC_PREP/20260109/21/94996520-d24f-3455-8f21-d7212a0ed5dc/1_org_zoom.jpg"
+      ],
+      "localImages": [
+        "assets/products/1082320758-0.webp",
+        "assets/products/1082320758-1.webp",
+        "assets/products/1082320758-2.webp"
       ]
     },
     {
@@ -2962,6 +2871,35 @@
       ]
     },
     {
+      "id": 1070922058,
+      "name": "El Yapımı Epoksi Tasarım | Sevgiyle Hazırlanmış Hobi Ürünü | Benzersiz ve Özgün",
+      "brand": "SAF HOBİ",
+      "category": "Dekoratif Obje ve Biblo",
+      "url": "https://www.trendyol.com/saf-hobi/el-yapimi-epoksi-tasarim-sevgiyle-hazirlanmis-hobi-urunu-benzersiz-ve-ozgun-p-1070922058",
+      "price": 450,
+      "originalPrice": null,
+      "priceText": "450",
+      "currency": "TL",
+      "rating": null,
+      "reviewCount": 0,
+      "freeCargo": true,
+      "badges": [
+        "Kargo Bedava",
+        "Kupon Fırsatı",
+        "2 Adede %10"
+      ],
+      "images": [
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1801/prod/QC_PREP/20251216/15/6bf65d0d-c1a8-3123-8771-e959eecde73f/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1800/prod/QC_PREP/20251216/15/b3a2ed4a-2aae-3f69-ad29-8d4584edb940/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1800/prod/QC_PREP/20251216/15/51e07076-72d8-373e-8e68-0116857060e1/1_org_zoom.jpg"
+      ],
+      "localImages": [
+        "assets/products/1070922058-0.webp",
+        "assets/products/1070922058-1.webp",
+        "assets/products/1070922058-2.webp"
+      ]
+    },
+    {
       "id": 1079296031,
       "name": "El Yapımı Epoksi Tasarım | Sevgiyle Hazırlanmış Hobi Ürünü | Benzersiz ve Özgün",
       "brand": "SAF HOBİ",
@@ -2991,11 +2929,40 @@
       ]
     },
     {
-      "id": 1093013756,
+      "id": 1070922101,
       "name": "El Yapımı Epoksi Tasarım | Sevgiyle Hazırlanmış Hobi Ürünü | Benzersiz ve Özgün",
       "brand": "SAF HOBİ",
       "category": "Dekoratif Obje ve Biblo",
-      "url": "https://www.trendyol.com/saf-hobi/el-yapimi-epoksi-tasarim-sevgiyle-hazirlanmis-hobi-urunu-benzersiz-ve-ozgun-p-1093013756",
+      "url": "https://www.trendyol.com/saf-hobi/el-yapimi-epoksi-tasarim-sevgiyle-hazirlanmis-hobi-urunu-benzersiz-ve-ozgun-p-1070922101",
+      "price": 450,
+      "originalPrice": null,
+      "priceText": "450",
+      "currency": "TL",
+      "rating": null,
+      "reviewCount": 0,
+      "freeCargo": true,
+      "badges": [
+        "Kargo Bedava",
+        "Kupon Fırsatı",
+        "2 Adede %10"
+      ],
+      "images": [
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1801/prod/QC_PREP/20251216/15/aeb38b47-6888-3c07-a173-336bfac5fa2e/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1801/prod/QC_PREP/20251216/15/e459874f-94d1-3792-9d65-08640a03dbb2/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1800/prod/QC_PREP/20251216/15/55f12531-9cc9-3f99-a878-e387c2c57364/1_org_zoom.jpg"
+      ],
+      "localImages": [
+        "assets/products/1070922101-0.webp",
+        "assets/products/1070922101-1.webp",
+        "assets/products/1070922101-2.webp"
+      ]
+    },
+    {
+      "id": 1093013263,
+      "name": "El Yapımı Epoksi Tasarım | Sevgiyle Hazırlanmış Hobi Ürünü | Benzersiz ve Özgün",
+      "brand": "SAF HOBİ",
+      "category": "Dekoratif Obje ve Biblo",
+      "url": "https://www.trendyol.com/saf-hobi/el-yapimi-epoksi-tasarim-sevgiyle-hazirlanmis-hobi-urunu-benzersiz-ve-ozgun-p-1093013263",
       "price": 500,
       "originalPrice": null,
       "priceText": "500",
@@ -3009,14 +2976,72 @@
         "2 Adede %10"
       ],
       "images": [
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1815/prod/QC_PREP/20260127/23/feef0c1f-de51-332b-9fce-cf70da73310f/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1816/prod/QC_PREP/20260127/23/e66f5dc3-4ed0-3955-8895-66799c476f69/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1815/prod/QC_PREP/20260127/23/11f1f607-35c6-37c9-89d1-4d5a9469f692/1_org_zoom.jpg"
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1817/prod/QC_PREP/20260127/23/b6e40e33-14d8-3979-9b8a-c51b376e4cb6/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1816/prod/QC_PREP/20260127/23/5a79a625-42cd-398d-84e2-940f656c6ddf/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1817/prod/QC_PREP/20260127/23/2e0a0cbc-b06f-3641-b963-ad53f55c9535/1_org_zoom.jpg"
       ],
       "localImages": [
-        "assets/products/1093013756-0.webp",
-        "assets/products/1093013756-1.webp",
-        "assets/products/1093013756-2.webp"
+        "assets/products/1093013263-0.webp",
+        "assets/products/1093013263-1.webp",
+        "assets/products/1093013263-2.webp"
+      ]
+    },
+    {
+      "id": 1093012552,
+      "name": "El Yapımı Epoksi Tasarım | Sevgiyle Hazırlanmış Hobi Ürünü | Benzersiz ve Özgün",
+      "brand": "SAF HOBİ",
+      "category": "Dekoratif Obje ve Biblo",
+      "url": "https://www.trendyol.com/saf-hobi/el-yapimi-epoksi-tasarim-sevgiyle-hazirlanmis-hobi-urunu-benzersiz-ve-ozgun-p-1093012552",
+      "price": 500,
+      "originalPrice": null,
+      "priceText": "500",
+      "currency": "TL",
+      "rating": null,
+      "reviewCount": 0,
+      "freeCargo": true,
+      "badges": [
+        "Kargo Bedava",
+        "Kupon Fırsatı",
+        "2 Adede %10"
+      ],
+      "images": [
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1815/prod/QC_PREP/20260127/23/16f05c41-11ae-3900-b6ea-6fc6d0175f03/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1815/prod/QC_PREP/20260127/23/dc18ea59-44d0-3c2f-a841-73ede6e83507/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1816/prod/QC_PREP/20260127/23/cb151967-c787-317a-84ae-0cf466691a48/1_org_zoom.jpg"
+      ],
+      "localImages": [
+        "assets/products/1093012552-0.webp",
+        "assets/products/1093012552-1.webp",
+        "assets/products/1093012552-2.webp"
+      ]
+    },
+    {
+      "id": 1093015204,
+      "name": "El Yapımı Epoksi Tasarım | Sevgiyle Hazırlanmış Hobi Ürünü | Benzersiz ve Özgün",
+      "brand": "SAF HOBİ",
+      "category": "Dekoratif Obje ve Biblo",
+      "url": "https://www.trendyol.com/saf-hobi/el-yapimi-epoksi-tasarim-sevgiyle-hazirlanmis-hobi-urunu-benzersiz-ve-ozgun-p-1093015204",
+      "price": 500,
+      "originalPrice": null,
+      "priceText": "500",
+      "currency": "TL",
+      "rating": null,
+      "reviewCount": 0,
+      "freeCargo": true,
+      "badges": [
+        "Kargo Bedava",
+        "Kupon Fırsatı",
+        "2 Adede %10"
+      ],
+      "images": [
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1817/prod/QC_PREP/20260127/23/9f9a6eda-e9ed-3f33-ae01-dfd87335802e/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1816/prod/QC_PREP/20260127/23/ce6dc010-a809-3f57-a6b0-850692621a20/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1816/prod/QC_PREP/20260127/23/ec838ca6-2ae3-3b6a-b927-72f106e93e6b/1_org_zoom.jpg"
+      ],
+      "localImages": [
+        "assets/products/1093015204-0.webp",
+        "assets/products/1093015204-1.webp",
+        "assets/products/1093015204-2.webp"
       ]
     },
     {
@@ -3287,35 +3312,6 @@
       ]
     },
     {
-      "id": 1227777231,
-      "name": "Saf Hobi Design® Atatürk Temalı Gün Işığı LED Duvar Dekoru – 30 cm",
-      "brand": "Saf Hobi Design Atölye Hand Made",
-      "category": "Duvar Dekorasyon Ürünü",
-      "url": "https://www.trendyol.com/saf-hobi-design-atolye-hand-made/saf-hobi-design-ataturk-temali-gun-isigi-led-duvar-dekoru-30-cm-p-1227777231",
-      "price": 2500,
-      "originalPrice": null,
-      "priceText": "2.500",
-      "currency": "TL",
-      "rating": null,
-      "reviewCount": 0,
-      "freeCargo": true,
-      "badges": [
-        "Kargo Bedava",
-        "Kupon Fırsatı",
-        "2 Adede %10"
-      ],
-      "images": [
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1998/prod/QC_PREP/20261031/20/47e43aff-c044-3c8b-8380-1af44e27b597/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty2000/prod/QC_PREP/20261031/20/a9625ec3-8207-3b1f-a125-9d64047d32e5/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1999/prod/QC_PREP/20261031/20/1c7ba02f-beae-3591-999e-1c7b20d80ed8/1_org_zoom.jpg"
-      ],
-      "localImages": [
-        "assets/products/1227777231-0.webp",
-        "assets/products/1227777231-1.webp",
-        "assets/products/1227777231-2.webp"
-      ]
-    },
-    {
       "id": 1227765483,
       "name": "Saf Hobi Design® Atatürk Temalı Gün Işığı LED Duvar Dekoru – 30 cm",
       "brand": "Saf Hobi Design Atölye Hand Made",
@@ -3342,6 +3338,35 @@
         "assets/products/1227765483-0.webp",
         "assets/products/1227765483-1.webp",
         "assets/products/1227765483-2.webp"
+      ]
+    },
+    {
+      "id": 1227777231,
+      "name": "Saf Hobi Design® Atatürk Temalı Gün Işığı LED Duvar Dekoru – 30 cm",
+      "brand": "Saf Hobi Design Atölye Hand Made",
+      "category": "Duvar Dekorasyon Ürünü",
+      "url": "https://www.trendyol.com/saf-hobi-design-atolye-hand-made/saf-hobi-design-ataturk-temali-gun-isigi-led-duvar-dekoru-30-cm-p-1227777231",
+      "price": 2500,
+      "originalPrice": null,
+      "priceText": "2.500",
+      "currency": "TL",
+      "rating": null,
+      "reviewCount": 0,
+      "freeCargo": true,
+      "badges": [
+        "Kargo Bedava",
+        "Kupon Fırsatı",
+        "2 Adede %10"
+      ],
+      "images": [
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1998/prod/QC_PREP/20261031/20/47e43aff-c044-3c8b-8380-1af44e27b597/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty2000/prod/QC_PREP/20261031/20/a9625ec3-8207-3b1f-a125-9d64047d32e5/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1999/prod/QC_PREP/20261031/20/1c7ba02f-beae-3591-999e-1c7b20d80ed8/1_org_zoom.jpg"
+      ],
+      "localImages": [
+        "assets/products/1227777231-0.webp",
+        "assets/products/1227777231-1.webp",
+        "assets/products/1227777231-2.webp"
       ]
     },
     {
@@ -3383,8 +3408,8 @@
       "reviewCount": 0,
       "freeCargo": true,
       "badges": [
-        "Kargo Bedava",
         "275 TL Kupon",
+        "Kargo Bedava",
         "2 Adede %10"
       ],
       "images": [
@@ -3549,31 +3574,6 @@
       ]
     },
     {
-      "id": 1184859502,
-      "name": "Kamp & Outdoor Çok Amaçlı Baharat ve Saklama Seti – Taşınabilir 6 Parça",
-      "brand": "SAF HOBİ ATÖLYE DESİGN",
-      "category": "Kamp Yemek Seti",
-      "url": "https://www.trendyol.com/saf-hobi-atolye-design/kamp-outdoor-cok-amacli-baharat-ve-saklama-seti-tasinabilir-6-parca-p-1184859502",
-      "price": 650,
-      "originalPrice": null,
-      "priceText": "650",
-      "currency": "TL",
-      "rating": null,
-      "reviewCount": 0,
-      "freeCargo": true,
-      "badges": [
-        "Kargo Bedava",
-        "Kupon Fırsatı",
-        "2 Adede %10"
-      ],
-      "images": [
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1902/prod/QC_PREP/20260813/17/391cbab7-5f4d-3cf6-b16c-d050683853d9/1_org_zoom.jpg"
-      ],
-      "localImages": [
-        "assets/products/1184859502-0.webp"
-      ]
-    },
-    {
       "id": 1201826167,
       "name": "Modüler Bölmeli Çevirmeli Kapaklı Taşıma ve Saklama Kabı – Kamp, Spor ve Seyahat",
       "brand": "SAF HOBİ ATÖLYE DESİGN",
@@ -3612,8 +3612,8 @@
       "reviewCount": 0,
       "freeCargo": true,
       "badges": [
-        "Kargo Bedava",
         "275 TL Kupon",
+        "Kargo Bedava",
         "2 Adede %10"
       ],
       "images": [
@@ -3662,8 +3662,8 @@
       "reviewCount": 0,
       "freeCargo": true,
       "badges": [
-        "Kargo Bedava",
-        "275 TL Kupon"
+        "275 TL Kupon",
+        "Kargo Bedava"
       ],
       "images": [
         "https://cdn.dsmcdn.com/mnresize/800/-/ty1945/prod/QC_PREP/20260822/17/1f4dc8ce-a5a1-3534-9596-00d7d3685231/1_org_zoom.jpg"
@@ -4157,7 +4157,7 @@
       "freeCargo": true,
       "badges": [
         "Kargo Bedava",
-        "50 TL Kupon",
+        "Kupon Fırsatı",
         "2 Adede %10"
       ],
       "images": [
@@ -4173,16 +4173,16 @@
       "brand": "Saf Hobi Design Atölye Hand Made",
       "category": "Masa ve Gece Lambası",
       "url": "https://www.trendyol.com/saf-hobi-design-atolye-hand-made/saf-hobi-roket-led-gece-lambasi-3d-baski-uzay-temali-dekoratif-masa-lambasi-isikli-kalkis-efekti-p-1231855567",
-      "price": 590,
-      "originalPrice": 765,
-      "priceText": "590,49",
+      "price": 850,
+      "originalPrice": null,
+      "priceText": "850",
       "currency": "TL",
       "rating": null,
       "reviewCount": 0,
       "freeCargo": true,
       "badges": [
         "Kargo Bedava",
-        "50 TL Kupon",
+        "Kupon Fırsatı",
         "2 Adede %10"
       ],
       "images": [
@@ -4256,8 +4256,8 @@
       "reviewCount": 0,
       "freeCargo": true,
       "badges": [
-        "Kargo Bedava",
         "275 TL Kupon",
+        "Kargo Bedava",
         "2 Adede %10"
       ],
       "images": [
@@ -4281,8 +4281,8 @@
       "reviewCount": 0,
       "freeCargo": true,
       "badges": [
-        "Kargo Bedava",
         "275 TL Kupon",
+        "Kargo Bedava",
         "2 Adede %10"
       ],
       "images": [
@@ -4398,6 +4398,35 @@
       ]
     },
     {
+      "id": 1135011967,
+      "name": "Kadın Mini Omuz Çantası Kapitone Desenli Zincir Tokalı Şık Günlük Çanta",
+      "brand": "SAF HOBİ",
+      "category": "Omuz Çantası",
+      "url": "https://www.trendyol.com/saf-hobi/kadin-mini-omuz-cantasi-kapitone-desenli-zincir-tokali-sik-gunluk-canta-p-1135011967",
+      "price": 450,
+      "originalPrice": null,
+      "priceText": "450",
+      "currency": "TL",
+      "rating": null,
+      "reviewCount": 0,
+      "freeCargo": true,
+      "badges": [
+        "Kargo Bedava",
+        "Kupon Fırsatı",
+        "2 Adede %10"
+      ],
+      "images": [
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1858/prod/QC_PREP/20260418/19/28688435-6625-305a-9c48-c127c7cd69fe/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1858/prod/QC_PREP/20260418/19/bbe22727-3a10-34b0-9496-5ab095c75f58/1_org_zoom.jpg",
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1857/prod/QC_PREP/20260418/19/4e2acb4c-6c0a-37fe-81a9-3fe383e36def/1_org_zoom.jpg"
+      ],
+      "localImages": [
+        "assets/products/1135011967-0.webp",
+        "assets/products/1135011967-1.webp",
+        "assets/products/1135011967-2.webp"
+      ]
+    },
+    {
       "id": 1135010609,
       "name": "Kadın Mini Omuz Çantası Kapitone Desenli Zincir Tokalı Şık Günlük Çanta",
       "brand": "SAF HOBİ",
@@ -4453,35 +4482,6 @@
         "assets/products/1135011972-0.webp",
         "assets/products/1135011972-1.webp",
         "assets/products/1135011972-2.webp"
-      ]
-    },
-    {
-      "id": 1135011967,
-      "name": "Kadın Mini Omuz Çantası Kapitone Desenli Zincir Tokalı Şık Günlük Çanta",
-      "brand": "SAF HOBİ",
-      "category": "Omuz Çantası",
-      "url": "https://www.trendyol.com/saf-hobi/kadin-mini-omuz-cantasi-kapitone-desenli-zincir-tokali-sik-gunluk-canta-p-1135011967",
-      "price": 450,
-      "originalPrice": null,
-      "priceText": "450",
-      "currency": "TL",
-      "rating": null,
-      "reviewCount": 0,
-      "freeCargo": true,
-      "badges": [
-        "Kargo Bedava",
-        "Kupon Fırsatı",
-        "2 Adede %10"
-      ],
-      "images": [
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1858/prod/QC_PREP/20260418/19/28688435-6625-305a-9c48-c127c7cd69fe/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1858/prod/QC_PREP/20260418/19/bbe22727-3a10-34b0-9496-5ab095c75f58/1_org_zoom.jpg",
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1857/prod/QC_PREP/20260418/19/4e2acb4c-6c0a-37fe-81a9-3fe383e36def/1_org_zoom.jpg"
-      ],
-      "localImages": [
-        "assets/products/1135011967-0.webp",
-        "assets/products/1135011967-1.webp",
-        "assets/products/1135011967-2.webp"
       ]
     },
     {
@@ -4723,6 +4723,31 @@
       ],
       "localImages": [
         "assets/products/1188760432-0.webp"
+      ]
+    },
+    {
+      "id": 1189808201,
+      "name": "2'si 1 Arada Elektrikli Diş Fırçası & Ağız Duşu – 500 ml",
+      "brand": "SAF HOBİ ATÖLYE DESİGN",
+      "category": "Pilli Diş Fırçası",
+      "url": "https://www.trendyol.com/saf-hobi-atolye-design/2-si-1-arada-elektrikli-dis-fircasi-agiz-dusu-500-ml-p-1189808201",
+      "price": 5500,
+      "originalPrice": null,
+      "priceText": "5.500",
+      "currency": "TL",
+      "rating": null,
+      "reviewCount": 0,
+      "freeCargo": true,
+      "badges": [
+        "Kargo Bedava",
+        "275 TL Kupon",
+        "2 Adede %10"
+      ],
+      "images": [
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1945/prod/QC_PREP/20260822/18/90552122-143b-3d3f-8e4d-01524ba668e0/1_org_zoom.jpg"
+      ],
+      "localImages": [
+        "assets/products/1189808201-0.webp"
       ]
     },
     {
@@ -5283,31 +5308,6 @@
       ]
     },
     {
-      "id": 1234117763,
-      "name": "Saf Hobi Design® Mini Ev Fener – LED Tea Light Mumluk",
-      "brand": "Saf Hobi Design Atölye Hand Made",
-      "category": "Şamdan & Mumluk",
-      "url": "https://www.trendyol.com/saf-hobi-design-atolye-hand-made/saf-hobi-design-mini-ev-fener-led-tea-light-mumluk-p-1234117763",
-      "price": 450,
-      "originalPrice": null,
-      "priceText": "450",
-      "currency": "TL",
-      "rating": null,
-      "reviewCount": 0,
-      "freeCargo": true,
-      "badges": [
-        "Kargo Bedava",
-        "Kupon Fırsatı",
-        "2 Adede %10"
-      ],
-      "images": [
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty2012/prod/QC_PREP/20261108/00/26fd31c2-571e-336f-b19a-b6bc72ef42f0/1_org_zoom.jpg"
-      ],
-      "localImages": [
-        "assets/products/1234117763-0.webp"
-      ]
-    },
-    {
       "id": 1234119186,
       "name": "Saf Hobi Design® Mini Ev Fener – LED Tea Light Mumluk",
       "brand": "Saf Hobi Design Atölye Hand Made",
@@ -5330,6 +5330,31 @@
       ],
       "localImages": [
         "assets/products/1234119186-0.webp"
+      ]
+    },
+    {
+      "id": 1234117763,
+      "name": "Saf Hobi Design® Mini Ev Fener – LED Tea Light Mumluk",
+      "brand": "Saf Hobi Design Atölye Hand Made",
+      "category": "Şamdan & Mumluk",
+      "url": "https://www.trendyol.com/saf-hobi-design-atolye-hand-made/saf-hobi-design-mini-ev-fener-led-tea-light-mumluk-p-1234117763",
+      "price": 450,
+      "originalPrice": null,
+      "priceText": "450",
+      "currency": "TL",
+      "rating": null,
+      "reviewCount": 0,
+      "freeCargo": true,
+      "badges": [
+        "Kargo Bedava",
+        "Kupon Fırsatı",
+        "2 Adede %10"
+      ],
+      "images": [
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty2012/prod/QC_PREP/20261108/00/26fd31c2-571e-336f-b19a-b6bc72ef42f0/1_org_zoom.jpg"
+      ],
+      "localImages": [
+        "assets/products/1234117763-0.webp"
       ]
     },
     {
@@ -5713,8 +5738,8 @@
       "reviewCount": 0,
       "freeCargo": true,
       "badges": [
-        "Kargo Bedava",
         "275 TL Kupon",
+        "Kargo Bedava",
         "2 Adede %10"
       ],
       "images": [
@@ -5773,6 +5798,30 @@
       ]
     },
     {
+      "id": 1175726604,
+      "name": "✏️ Süper Sonsuz Kalem (Bitmeyen Kalem) – Silinmeyen Konfor, Uzun Ömürlü Kullanım",
+      "brand": "SAF HOBİ ATÖLYE DESİGN",
+      "category": "Tükenmez Kalem",
+      "url": "https://www.trendyol.com/saf-hobi-atolye-design/super-sonsuz-kalem-bitmeyen-kalem-silinmeyen-konfor-uzun-omurlu-kullanim-p-1175726604",
+      "price": 220,
+      "originalPrice": null,
+      "priceText": "220",
+      "currency": "TL",
+      "rating": null,
+      "reviewCount": 0,
+      "freeCargo": false,
+      "badges": [
+        "Kupon Fırsatı",
+        "2 Adede %10"
+      ],
+      "images": [
+        "https://cdn.dsmcdn.com/mnresize/800/-/ty1908/prod/QC_PREP/20260724/23/98c58baf-6e3e-3c13-9b1c-259d04622890/1_org_zoom.jpg"
+      ],
+      "localImages": [
+        "assets/products/1175726604-0.webp"
+      ]
+    },
+    {
       "id": 1175726633,
       "name": "✏️ Süper Sonsuz Kalem (Bitmeyen Kalem) – Silinmeyen Konfor, Uzun Ömürlü Kullanım",
       "brand": "SAF HOBİ ATÖLYE DESİGN",
@@ -5818,30 +5867,6 @@
       ],
       "localImages": [
         "assets/products/1175726904-0.webp"
-      ]
-    },
-    {
-      "id": 1175726604,
-      "name": "✏️ Süper Sonsuz Kalem (Bitmeyen Kalem) – Silinmeyen Konfor, Uzun Ömürlü Kullanım",
-      "brand": "SAF HOBİ ATÖLYE DESİGN",
-      "category": "Tükenmez Kalem",
-      "url": "https://www.trendyol.com/saf-hobi-atolye-design/super-sonsuz-kalem-bitmeyen-kalem-silinmeyen-konfor-uzun-omurlu-kullanim-p-1175726604",
-      "price": 220,
-      "originalPrice": null,
-      "priceText": "220",
-      "currency": "TL",
-      "rating": null,
-      "reviewCount": 0,
-      "freeCargo": false,
-      "badges": [
-        "Kupon Fırsatı",
-        "2 Adede %10"
-      ],
-      "images": [
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty1908/prod/QC_PREP/20260724/23/98c58baf-6e3e-3c13-9b1c-259d04622890/1_org_zoom.jpg"
-      ],
-      "localImages": [
-        "assets/products/1175726604-0.webp"
       ]
     },
     {
@@ -6294,14 +6319,15 @@
       "brand": "Saf Hobi Design Atölye Hand Made",
       "category": "Yılbaşı Süsü",
       "url": "https://www.trendyol.com/saf-hobi-design-atolye-hand-made/saf-hobi-design-dekoratif-yilbasi-cam-agaci-3d-baski-yesil-masa-ve-raf-susu-p-1231910077",
-      "price": 236,
-      "originalPrice": 315,
-      "priceText": "235,65",
+      "price": 350,
+      "originalPrice": null,
+      "priceText": "350",
       "currency": "TL",
       "rating": null,
       "reviewCount": 0,
-      "freeCargo": false,
+      "freeCargo": true,
       "badges": [
+        "Kargo Bedava",
         "Kupon Fırsatı",
         "2 Adede %10"
       ],
@@ -6517,43 +6543,20 @@
       ]
     },
     {
-      "id": 1231887261,
-      "name": "Saf Hobi Design Noel Baba Yılbaşı Kapı Köşe Süsü Kar Tanesi ve Fiyonk Detaylı 3D Baskı ( SAĞ TARAF )",
-      "brand": "Saf Hobi Design Atölye Hand Made",
-      "category": "Yılbaşı Süsü",
-      "url": "https://www.trendyol.com/saf-hobi-design-atolye-hand-made/saf-hobi-design-noel-baba-yilbasi-kapi-kose-susu-kar-tanesi-ve-fiyonk-detayli-3d-baski-sag-taraf-p-1231887261",
-      "price": 301,
-      "originalPrice": 405,
-      "priceText": "301,05",
-      "currency": "TL",
-      "rating": null,
-      "reviewCount": 0,
-      "freeCargo": false,
-      "badges": [
-        "Kupon Fırsatı",
-        "2 Adede %10"
-      ],
-      "images": [
-        "https://cdn.dsmcdn.com/mnresize/800/-/ty2007/prod/QC_PREP/20261105/20/c7372295-c65b-3b15-afd2-50438598733b/1_org_zoom.jpg"
-      ],
-      "localImages": [
-        "assets/products/1231887261-0.webp"
-      ]
-    },
-    {
       "id": 1231887669,
       "name": "Saf Hobi Design Noel Baba Yılbaşı Kapı Köşe Süsü Kar Tanesi ve Fiyonk Detaylı 3D Baskı ( SOL TARAF )",
       "brand": "Saf Hobi Design Atölye Hand Made",
       "category": "Yılbaşı Süsü",
       "url": "https://www.trendyol.com/saf-hobi-design-atolye-hand-made/saf-hobi-design-noel-baba-yilbasi-kapi-kose-susu-kar-tanesi-ve-fiyonk-detayli-3d-baski-sol-taraf-p-1231887669",
-      "price": 313,
-      "originalPrice": 405,
-      "priceText": "312,50",
+      "price": 450,
+      "originalPrice": null,
+      "priceText": "450",
       "currency": "TL",
       "rating": null,
       "reviewCount": 0,
-      "freeCargo": false,
+      "freeCargo": true,
       "badges": [
+        "Kargo Bedava",
         "Kupon Fırsatı",
         "2 Adede %10"
       ],
