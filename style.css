@@ -901,4 +901,9 @@ h1, h2, h3 { font-family: var(--font-display); font-weight: 600; line-height: 1.
   font-family: var(--font-display); font-weight: 600;
   letter-spacing: -0.04em; line-height: 0.95;
 }
-.footer-fuzzy .fcf-haze::after { display: none; }
+/* sis katmanı üstteki footer ile birleşimde koyu bant bırakıyor; yerine yaratıklar yukarıdan solarak giriyor */
+.footer-fuzzy .fcf-haze { display: none; }
+.footer-fuzzy .fcf-stage {
+  -webkit-mask-image: linear-gradient(transparent, #000 90px);
+  mask-image: linear-gradient(transparent, #000 90px);
+}
