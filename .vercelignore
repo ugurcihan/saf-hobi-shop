@@ -4,3 +4,5 @@ scripts
 probe*.mjs
 *.md
 !README.md
+components
+tsconfig.json

@@ -876,3 +876,29 @@ h1, h2, h3 { font-family: var(--font-display); font-weight: 600; line-height: 1.
   border-radius: 2px; pointer-events: none;
   will-change: transform, opacity;
 }
+
+/* ---------- footer: sayaç yanındaki tasarımcı bağlantısı ---------- */
+.footer-badges { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0.6rem; }
+.designer-link {
+  padding: 0.35em 0.9em;
+  background: var(--glass);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  transition: color 0.2s, border-color 0.2s;
+}
+.designer-link:hover { color: #fff; border-color: var(--pink-300); }
+
+/* ---------- tüylü yaratık şeridi (components/footer.tsx) ---------- */
+.footer-fuzzy.fcf-root {
+  --color-background: rgba(10, 7, 4, 0.62);
+  --color-foreground: var(--text);
+  z-index: 1;
+  padding-top: 0;
+  border-top: 0;
+  backdrop-filter: blur(10px);
+}
+.footer-fuzzy .fcf-word {
+  font-family: var(--font-display); font-weight: 600;
+  letter-spacing: -0.04em; line-height: 0.95;
+}
+.footer-fuzzy .fcf-haze::after { display: none; }
